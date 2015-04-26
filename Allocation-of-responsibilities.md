@@ -3,5 +3,5 @@
 * **database & backend** - @zvolas8 @levejhak 
 * **XML Schema & output** - @charlliz @rudky4
 * **XSLT transformation** - @levejhak @zvolas8
-* **Project Management** & Presentation - @rudky4
+* **Project Management & Presentation** - @rudky4
 * **GUI (app for Win)** - @levejhak @charlliz
